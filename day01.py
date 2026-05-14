@@ -1,4 +1,4 @@
-# Exercise Level 1
+# Exercise Day 1
 # python version 
 import sys 
 print (sys.version)
